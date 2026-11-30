@@ -1,23 +1,24 @@
 # Higress Governance Review
 
-This is the Higress project's self-assessed Governance Review for its CNCF
-Incubation application. It follows the current CNCF TOC
-[Governance Review Template](https://github.com/cncf/toc/blob/main/toc_subprojects/project-reviews-subproject/governance-review-template.md).
-A CNCF Project Reviews reviewer may amend the assessment and findings during
-the public review.
+Higress submitted its application to move from CNCF Sandbox to Incubation on
+2026-09-04. The application is open and awaiting TOC triage in
+[cncf/toc#2291](https://github.com/cncf/toc/issues/2291).
+This supporting self-assessment follows the CNCF TOC
+[Governance Review Template](https://github.com/cncf/toc/blob/main/operations/project-reviews/governance-review-template.md).
 
-- **Review state:** Project self-assessment approved in
-  [higress-group/higress#4177](https://github.com/higress-group/higress/pull/4177);
-  no project-side Must-Fix items remain; CNCF Project Reviews verification
-  pending
+- **Review state:** The project approved its self-assessment in
+  [higress-group/higress#4177](https://github.com/higress-group/higress/pull/4177).
+  CNCF verification is pending in the
+  [governance review request](https://github.com/cncf/toc/issues/2267).
 - **Evidence branches:**
   [`higress-group/community@main`](https://github.com/higress-group/community/tree/main)
   for project-wide governance material, and
   [`higress-group/higress@main`](https://github.com/higress-group/higress/tree/main)
   for repository-specific evidence
 - **Template verified:** 2026-08-06 against `cncf/toc` `main`
-- **Intended TOC snapshot:**
-  `projects/higress/governance-review/YYYY-MM-DD.md`
+- **Proposed TOC snapshot:** The project submitted
+  `projects/higress/governance-review/2026-10-12.md` for review in
+  [cncf/toc#2325](https://github.com/cncf/toc/pull/2325).
 
 This is the project-maintained working copy. CNCF reviewers may revise the
 status and findings before a dated snapshot is archived in `cncf/toc`.
@@ -26,7 +27,7 @@ snapshot is archived.
 
 ## Summary and Assessment
 
-**Status: Satisfactory**
+**Project self-assessment: Satisfactory**
 
 Higress has discoverable governance, maintainer, code-owner, contribution,
 community, security, and Code of Conduct documents. The project defines
@@ -63,8 +64,7 @@ It does not infer private processes or settings that are not publicly recorded.
 
 ### Must-Fix Items
 
-No project-side Must-Fix items remain in this self-assessment. CNCF Project
-Reviews verification and the dated `cncf/toc` snapshot remain pending.
+No project-side Must-Fix items remain in this self-assessment.
 
 ### Points of Excellence
 
@@ -98,10 +98,6 @@ governance maturity:
 ---
 
 ## Review
-
-This review audits the project's current governance evidence. The project's
-Incubation application has not yet been opened; this file is the project's
-self-assessment to accompany that application.
 
 ### Governance Summary
 
